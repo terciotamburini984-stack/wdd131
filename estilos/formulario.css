@@ -1,0 +1,317 @@
+
+:root {
+    --primary-color: #183B4E;
+    --secondary-color: #246B65;
+    --background-color: #F0F4F5;
+    --surface-color: #FFFFFF;
+    --muted-color: #526671;
+}
+
+/* Configuracoes gerais */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    line-height: 1.5;
+}
+
+/* Cabecalho */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+/* Conteudo principal */
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* Formulario */
+
+.formulario {
+    background-color: var(--surface-color);
+    border: 1px solid var(--muted-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.instrucao {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+    margin: 0 0 1rem;
+}
+
+.campo {
+    margin: 0 0 1.5rem;
+}
+
+fieldset {
+    min-width: 0;
+    border: 0;
+    padding: 0;
+}
+
+label,
+legend {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.campo > label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+}
+
+.opcional {
+    color: var(--muted-color);
+    font-weight: 400;
+    font-size: 0.85rem;
+}
+
+/* Campos de entrada */
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 0.75rem;
+    border: 1px solid var(--muted-color);
+    border-radius: 4px;
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted-color);
+    opacity: 1;
+}
+
+/* Classificacao geral */
+
+.classificacao {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.25rem;
+}
+
+.opcao-classificacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0.25rem 0;
+}
+
+.opcao-classificacao label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 400;
+}
+
+.opcao-classificacao label span:first-child {
+    color: var(--secondary-color);
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin: 0.5rem 0;
+    cursor: pointer;
+    accent-color: var(--secondary-color);
+}
+
+.opcao-classificacao:has(input:checked) {
+    background-color: var(--background-color);
+    border-radius: 4px;
+}
+
+.opcao-classificacao:has(input:checked)
+label span:first-child {
+    color: var(--primary-color);
+}
+
+/* Recursos uteis */
+
+.opcao-recurso {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px;
+}
+
+.opcao-recurso label {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-height: 44px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    cursor: pointer;
+    accent-color: var(--secondary-color);
+}
+
+/* Botoes */
+
+input[type="submit"],
+.botao-retorno {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--secondary-color);
+    border-radius: 4px;
+    background-color: var(--secondary-color);
+    color: var(--surface-color);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+.botao-retorno:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Navegacao por teclado */
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+/* Pagina de confirmacao */
+
+.confirmacao {
+    background-color: var(--surface-color);
+    border: 1px solid var(--muted-color);
+    border-radius: 8px;
+    padding: 2rem 1.25rem;
+    text-align: center;
+}
+
+.confirmacao h2 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+.contador {
+    background-color: var(--background-color);
+    border: 1px solid var(--muted-color);
+    border-radius: 6px;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.contador h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+#total-avaliacoes {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin: 0.5rem 0;
+}
+
+.contador .instrucao {
+    margin-bottom: 0;
+}
+
+/* Rodape */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0.35rem 0;
+}
+
+/* Telas maiores */
+
+@media screen and (min-width: 700px) {
+    main {
+        padding: 2rem 1rem;
+    }
+
+    .formulario,
+    .confirmacao {
+        padding: 2rem;
+    }
+
+    .classificacao {
+        gap: 0.75rem;
+    }
+
+    .opcao-classificacao label {
+        font-size: 0.9rem;
+    }
+
+    .opcao-classificacao label span:first-child {
+        font-size: 2.5rem;
+    }
+}
