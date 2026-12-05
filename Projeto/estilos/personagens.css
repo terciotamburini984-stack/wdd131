@@ -1,6 +1,4 @@
 
-/* Organização dos cartões das raças */
-
 .grade-racas {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
@@ -13,8 +11,6 @@
     display: flex;
     flex-direction: column;
 }
-
-/* Ilustrações das raças */
 
 .imagem-raca {
     display: block;
@@ -43,8 +39,6 @@
     hyphens: auto;
 }
 
-/* Ilustrações dos personagens */
-
 .imagem-personagem {
     display: block;
     width: 100%;
@@ -69,16 +63,12 @@
     margin-top: 0.35rem;
 }
 
-/* Tablets */
-
 @media screen and (min-width: 600px) {
 
     .grade-racas {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
-
-/* Computadores */
 
 @media screen and (min-width: 1000px) {
 

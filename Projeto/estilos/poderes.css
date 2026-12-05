@@ -1,14 +1,10 @@
 
-/* Títulos dos grupos de talismãs */
-
 .titulo-talismas {
     text-align: center;
     color: var(--verde);
     margin: 2rem 0 1.25rem;
     font-size: 1.4rem;
 }
-
-/* Organização dos talismãs */
 
 .grade-talismas {
     grid-template-columns: minmax(0, 1fr);
@@ -21,8 +17,6 @@
     overflow: hidden;
     align-self: start;
 }
-
-/* Área interativa dos cartões */
 
 .cartao-talisma summary {
     display: block;
@@ -41,8 +35,6 @@
     outline-offset: -4px;
 }
 
-/* Ilustrações dos talismãs */
-
 .imagem-talisma {
     display: block;
     width: 100%;
@@ -52,8 +44,6 @@
     background-color: #e8e3d8;
     border-bottom: 1px solid var(--dourado);
 }
-
-/* Identificação dos talismãs */
 
 .nome-talisma {
     display: flex;
@@ -66,8 +56,6 @@
     font-size: 1rem;
     font-weight: 700;
 }
-
-/* Indicador de expansão */
 
 .nome-talisma::after {
     content: "+";
@@ -82,8 +70,6 @@
 .cartao-talisma summary:hover .nome-talisma {
     background-color: #f0eadc;
 }
-
-/* Informações reveladas */
 
 .conteudo-talisma {
     padding: 1.25rem;
@@ -107,16 +93,12 @@
     margin-bottom: 0;
 }
 
-/* Tablets */
-
 @media screen and (min-width: 600px) {
 
     .grade-talismas {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
-
-/* Computadores */
 
 @media screen and (min-width: 1000px) {
 

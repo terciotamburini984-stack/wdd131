@@ -1,6 +1,4 @@
 
-/* Apresentação da página inicial */
-
 .hero-inicio {
     background: linear-gradient(
         rgba(21, 35, 53, 0.65),
@@ -9,8 +7,6 @@
     url("../imagens/mundo/panorama-aurezen.webp")
     center / cover no-repeat;
 }
-
-/* Mapa do continente */
 
 .mapa-continente {
     margin: 0 auto 1.5rem;
@@ -33,8 +29,6 @@
     font-size: 0.9rem;
     font-style: italic;
 }
-
-/* Ilustrações das capitais */
 
 .cartao-capital img {
     display: block;
