@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça as quatro raças de Aurezen e descubra os personagens, suas afiliações, poderes e trajetórias.">
+    <meta name="author" content="Tércio Tamburini de Lima Melo">
+
+    <title>Raças e personagens | Mundo de Aurezen</title>
+
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Lora:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/aurezen.css">
+    <link rel="stylesheet" href="estilos/personagens.css">
+
+    <script src="scripts/aurezen.js" defer></script>
+    <script src="scripts/personagens.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="barra">
+
+            <a class="marca" href="index.html">
+                <img src="imagens/emblema-aurezen.png" width="48" height="48" alt="">
+                Mundo de Aurezen
+            </a>
+
+            <button id="menu" type="button" aria-controls="navegacao" aria-expanded="false" hidden>Menu</button>
+
+            <nav id="navegacao" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="personagens.html" aria-current="page">Raças e personagens</a>
+                <a href="sistema-de-poder.html">Sistema de poder</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <section class="hero">
+            <img src="imagens/emblema-aurezen.png" width="160" height="160" alt="Emblema de Aurezen">
+
+            <h1>Raças e personagens</h1>
+
+            <p>Quatro povos, diferentes tradições e histórias que se entrelaçam.</p>
+        </section>
+
+        <!-- RAÇAS DE AUREZEN -->
+
+        <section class="secao">
+            <h2>Os povos de Aurezen</h2>
+
+            <div class="grade grade-racas">
+
+                <article class="cartao cartao-raca">
+
+                    <img
+                        src="imagens/racas/humanos.webp"
+                        alt="Representação dos humanos de Aurezen"
+                        class="imagem-raca"
+                        loading="lazy"
+                    >
+
+                    <div class="conteudo-raca">
+
+                        <h3>Humanos</h3>
+
+                        <p>
+                            Habitam sobretudo o nordeste e o sudoeste do
+                            continente. Ardenfall é sua capital.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="cartao cartao-raca">
+
+                    <img
+                        src="imagens/racas/elfos.webp"
+                        alt="Representação dos elfos de Aurezen, caracterizados por suas orelhas pontiagudas"
+                        class="imagem-raca"
+                        loading="lazy"
+                    >
+
+                    <div class="conteudo-raca">
+
+                        <h3>Elfos</h3>
+
+                        <p>
+                            Habitam as montanhas Mirelion, no norte do
+                            continente, e têm Elyndross como capital.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="cartao cartao-raca">
+
+                    <img
+                        src="imagens/racas/felkians.webp"
+                        alt="Três Felkians representando diferentes espécies animais"
+                        class="imagem-raca"
+                        loading="lazy"
+                    >
+
+                    <div class="conteudo-raca">
+
+                        <h3>Felkians</h3>
+
+                        <p>
+                            Povo caracterizado por seus traços animais.
+                            Felzian é sua capital.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="cartao cartao-raca">
+
+                    <img
+                        src="imagens/racas/fadas.webp"
+                        alt="Representação de uma fada de Aurezen com asas translúcidas"
+                        class="imagem-raca"
+                        loading="lazy"
+                    >
+
+                    <div class="conteudo-raca">
+
+                        <h3>Fadas</h3>
+
+                        <p>
+                            Habitam a floresta de Auralyn, onde se encontra
+                            Sylphira, sua capital.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PERSONAGENS DE AUREZEN -->
+
+        <section class="secao" id="elenco">
+
+            <h2>Personagens de Aurezen</h2>
+
+            <p class="introducao-personagens">
+                Conheça os personagens que dão vida ao universo de Aurezen.
+                De diferentes raças, origens e convicções, suas trajetórias
+                se entrelaçam em um continente marcado por tradições,
+                conflitos e mistérios.
+            </p>
+
+            <div class="filtro-personagens">
+
+                <label for="filtro">Filtrar por raça</label>
+
+                <select id="filtro">
+                    <option value="todas">Todas as raças</option>
+                    <option value="Humanos">Humanos</option>
+                    <option value="Elfos">Elfos</option>
+                    <option value="Felkians">Felkians</option>
+                    <option value="Fadas">Fadas</option>
+                </select>
+
+                <p id="contagem" role="status"></p>
+
+            </div>
+
+            <div id="personagens" class="grade grade-personagens"></div>
+
+            <noscript>
+                <p>Ative o JavaScript para consultar os cartões interativos.</p>
+            </noscript>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <img src="imagens/emblema-aurezen.png" width="48" height="48" loading="lazy" alt="">
+
+        <p>&copy; 2026 Tércio Tamburini de Lima Melo. Todos os direitos reservados.</p>
+
+        <p>
+            <a href="referencias.html">Referências</a> ·
+            <a href="direitos-autorais.html">Direitos autorais</a>
+        </p>
+    </footer>
+
+</body>
+</html>

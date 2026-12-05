@@ -1,0 +1,47 @@
+
+/* Apresentação da página inicial */
+
+.hero-inicio {
+    background: linear-gradient(
+        rgba(21, 35, 53, 0.65),
+        rgba(21, 35, 53, 0.8)
+    ),
+    url("../imagens/mundo/panorama-aurezen.webp")
+    center / cover no-repeat;
+}
+
+/* Mapa do continente */
+
+.mapa-continente {
+    margin: 0 auto 1.5rem;
+    border: 1px solid var(--dourado);
+    border-radius: 0.35rem;
+    overflow: hidden;
+    background: #fffdf7;
+}
+
+.mapa-continente img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mapa-continente figcaption {
+    padding: 0.65rem 1rem;
+    text-align: center;
+    color: var(--verde);
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* Ilustrações das capitais */
+
+.cartao-capital img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0.25rem;
+    margin-bottom: 1rem;
+}

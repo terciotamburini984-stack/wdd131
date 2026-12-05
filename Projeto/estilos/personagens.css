@@ -1,0 +1,88 @@
+
+/* Organização dos cartões das raças */
+
+.grade-racas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.cartao-raca {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ilustrações das raças */
+
+.imagem-raca {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #e8e3d8;
+    border-bottom: 1px solid var(--dourado);
+}
+
+.conteudo-raca {
+    padding: 1.25rem;
+    flex: 1;
+}
+
+.conteudo-raca h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    margin: 0 0 1rem;
+}
+
+.conteudo-raca p {
+    margin: 0;
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Ilustrações dos personagens */
+
+.imagem-personagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    background-color: #e8e3d8;
+    border-bottom: 1px solid var(--dourado);
+}
+
+/* Identificação dos personagens */
+
+.identidade-personagem {
+    text-align: center;
+}
+
+.identidade-personagem h3 {
+    font-size: 1.5rem;
+}
+
+.nome-completo {
+    margin-top: 0.35rem;
+}
+
+/* Tablets */
+
+@media screen and (min-width: 600px) {
+
+    .grade-racas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Computadores */
+
+@media screen and (min-width: 1000px) {
+
+    .grade-racas {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
